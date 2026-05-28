@@ -1,0 +1,42 @@
+.product-card {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card-img {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+  background: var(--surface2);
+}
+.product-card-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.product-card:hover .product-card-img img { transform: scale(1.05); }
+
+.product-type-badge {
+  position: absolute;
+  top: 8px; left: 8px;
+}
+
+.product-card-body {
+  padding: 12px;
+}
+.product-card-name {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.product-card-price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  color: var(--accent);
+  letter-spacing: 0.03em;
+}
