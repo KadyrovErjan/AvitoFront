@@ -1,4 +1,4 @@
-const BASE_URL = 'http://51.21.248.6/ru';
+const BASE_URL = '/api';
 
 // --- Auth helpers ---
 export const getToken = () => localStorage.getItem('access_token');
