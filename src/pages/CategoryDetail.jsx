@@ -3,7 +3,6 @@ import { useParams, Link } from 'react-router-dom';
 import { getCategory, getSubCategory } from '../api';
 import ProductCard from '../components/ProductCard';
 
-const BASE = 'http://51.21.248.6';
 
 export default function CategoryDetail() {
   const { id } = useParams();

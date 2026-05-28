@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect } from 'react';
+import React, { createContext, useContext, useState } from 'react';
 import { clearTokens, getToken } from '../api';
 
 const AuthContext = createContext(null);
